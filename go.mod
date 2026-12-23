@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/dioad/util v0.9.0
-	github.com/go-viper/mapstructure/v2 v2.5.0
+	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/stretchr/testify v1.12.1
 )
 
