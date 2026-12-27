@@ -8,6 +8,8 @@ Checks for configuration that dioad services, libraries and plugins load:
   holds the checks services repeat for listen addresses, URLs and durations
   (`CheckListenAddress`, `IsLoopbackAddress`, `ListenAddressesConflict`,
   `CheckURL`, `CheckHTTPURL`, `CheckNonNegative`).
+  `ApplyRenames` keeps a file that uses a key's old name working: it moves the
+  setting to the new key before `Decode`, and returns a warning naming it.
 - `configwalk` reads config structs the way the loader does: keys from
   `mapstructure` tags with squashed and embedded structs inlined, a walk over
   every reachable struct, the defaults a constructor sets, the patterns of
